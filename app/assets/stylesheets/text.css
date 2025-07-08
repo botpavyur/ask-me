@@ -1,0 +1,40 @@
+body {
+  color: #151E3F;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+a {
+  color: #7B7A80;
+}
+
+.title-lg {
+  font-size: 175%;
+}
+
+.title-md, title {
+  font-size: 150%;
+}
+
+.title-sm {
+  font-size: 125%;
+}
+
+.text_sm {
+  font-size: 80%;
+}
+
+.fa {
+  color: #DC9E82;
+}
+
+.text-grey {
+  color: #a0a0a0;
+}
+
+.text-red {
+  color: red;
+}
+
+.text-bold {
+  font-weight: bold;
+}

@@ -1,0 +1,34 @@
+body {
+  background: #151E3F;
+  display: flex;
+  justify-content: center;
+}
+
+.wrapper {
+  max-width: 800px;
+  margin: 40px;
+  width: 100%;
+}
+
+.container {
+  background: #F2F3D9;
+
+}
+
+.container, .navbar {
+  padding: 20px;
+}
+
+.navbar {
+  align-items: center;
+  background-color: #324a9e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+

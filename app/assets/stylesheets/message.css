@@ -1,0 +1,17 @@
+.message {
+  border: 1px solid #d0d0d0;
+  padding: 10px 15px;
+}
+
+.message-notice {
+  background-color: #ffc4a8;
+  border-color: #dc9f82da;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.message-alert {
+  background-color: #ffd2d2;
+  border-color: #d00000;
+  border-radius: 10px;
+}

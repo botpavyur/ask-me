@@ -1,0 +1,12 @@
+<div class = "container">
+  <h2 class="title-lg mb">Edit question <%= @question.id %></h2>
+  
+  <%= render 'form', question: @question%>
+
+  <p class= "mt"><%= link_to 'Check all questions', questions_path %></p>
+  <p class= "mt"><%= link_to "Create new question", new_question_path%></p>
+
+  <div class= "mt"> 
+    <%= button_to "Delete question", question_path(@question), method: :delete %>
+  </div>
+</div>
